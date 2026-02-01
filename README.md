@@ -111,8 +111,8 @@ This highlights a **safety-relevant trade-off between decision granularity and r
 ---
 
 ## Full Paper
-A complete academic manuscript with statistical analysis, confidence intervals, and formal derivations is available as:
-/paper/Stability-Oriented-Stop-Decision-Design.pdf
+A complete academic manuscript with statistical analysis, confidence intervals, and formal derivations is available here:  
+[Stability-Oriented-Stop-Decision-Design.pdf](paper/Stability-Oriented-Stop-Decision-Design.pdf)
 
 ---
 
