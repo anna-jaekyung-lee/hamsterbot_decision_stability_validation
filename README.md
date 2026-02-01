@@ -117,7 +117,7 @@ A complete academic manuscript with statistical analysis, confidence intervals, 
 ---
 
 ## Author
-**Jaekyung Lee**  
+**Jaekyung Anna Lee**  
 Department of Mechanical Engineering, Yonsei University  
 Email: jjjlldk@gmail.com
 
